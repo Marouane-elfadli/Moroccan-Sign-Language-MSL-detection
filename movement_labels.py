@@ -1,6 +1,6 @@
 # Dictionnaire de correspondance entre numéros et descriptions des mouvements
 MOVEMENT_LABELS = {
-    '1': 'nn',
+    '1': 'kidayer labas',
     '2': 'shehal f3emrek',
     '3': 'kidayer labas',
     '4': 'shno smitek',
@@ -64,4 +64,5 @@ MOVEMENT_LABELS = {
 
 # Fonction pour obtenir le nom du mouvement à partir de son numéro
 def get_movement_name(movement_number):
+
     return MOVEMENT_LABELS.get(movement_number, movement_number)
