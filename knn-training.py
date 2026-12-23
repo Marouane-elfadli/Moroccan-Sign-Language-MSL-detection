@@ -23,13 +23,15 @@ for file in os.listdir(DATA_DIR):
                 data = data.values
 
             #  Vérifie que c’est bien un tableau 2D ou 1D
-            if len(data.shape) == 2:  # ex: (1, 63)
-                data = data[0]  # on garde juste la première ligne
-            elif len(data.shape) != 1:
+            if len(data.shape) == 2:  # ex: (nombre d'images, 63)
+                rows = data  # on garde toutes les images de la vidéo
+            elif len(data.shape) == 1:
+                rows = [data]
+            else:
                 continue  # on ignore les formats bizarres
 
-            X.append(data)
-            y.append(label)
+            X.extend(rows)
+            y.extend([label] * len(rows))
 
 # Entraînement KNN
 X = np.array(X)
