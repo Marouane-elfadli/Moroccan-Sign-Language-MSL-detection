@@ -2,7 +2,7 @@
 
 Sign in front of a webcam and read the meaning in Darija, in real time.
 
-**لغة الإشارة المغربية** · Python · MediaPipe · scikit-learn · MIT license
+Python · MediaPipe · scikit-learn · MIT license · **لغة الإشارة المغربية**
 
 <img src="docs/preview.jpg" alt="Webcam window: two hands tracked with MediaPipe, and the recognised phrase '2imta tzaditi' written above" width="560">
 
@@ -45,8 +45,8 @@ python temp-reel.py      # opens the webcam, press Esc to quit
 
 ```mermaid
 flowchart LR
-    A[Video or webcam] --> B[MediaPipe Hands]
-    B --> C[63 numbers per hand]
+    A[Webcam] --> B[MediaPipe]
+    B --> C[Hand points]
     C --> D[KNN model]
     D --> E[Darija text]
 ```
